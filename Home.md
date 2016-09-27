@@ -1,4 +1,5 @@
-Welcome to the prettyunit wiki!
+Welcome to the prettyunit. wiki!
 
-Woohoo
+Woohoo!
 
+You can email the maintainer of this project at andrew.scott<at>drownedcoast.xyz
